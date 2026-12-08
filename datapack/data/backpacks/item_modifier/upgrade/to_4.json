@@ -1,5 +1,17 @@
 {
-  "type": "minecraft:set_custom_data",
-  "tag": "{backpacks:{tier:2,contents:{slots:40}}}"
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": "{backpacks:{tier:3,contents:{slots:40}}}"
+    },
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:block_entity_data": {
+          "id": "minecraft:structure_block"
+        }
+      }
+    }
+  ]
 }
-
