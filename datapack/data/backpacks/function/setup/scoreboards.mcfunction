@@ -1,0 +1,1 @@
+data modify storage backpacks:state initialized set value 1b

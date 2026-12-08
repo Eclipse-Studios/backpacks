@@ -27,3 +27,7 @@ tellraw @a [{"text":"[BP] ","color":"yellow"},{"text":"Backpacks!","underlined":
 tellraw @a [{"text":"[BP] ","color":"yellow"},{"translate":"load.backpacks.message.1","color":"light_purple"}]
 tellraw @a [{"text":"[BP] ","color":"yellow"},{"text":"[Discord]","underlined":true,"color":"blue","click_event":{"action":"open_url","url":"https://discord.gg/X2NTE7hkq8"}},{"text":" ✦ ","color":"dark_aqua"},{"text":"[YouTube]","underlined":true,"color":"red","click_event":{"action":"open_url","url":"https://www.youtube.com/@EclipseStudiosMC"}},{"text":" ✦ ","color":"dark_aqua"},{"text":"[GitHub]","underlined":true,"color":"dark_gray","click_event":{"action":"open_url","url":"https://github.com/EclipseStudiosMC"}},{"text":" ✦ ","color":"dark_aqua"},{"text":"[Modrinth]","underlined":true,"color":"green","click_event":{"action":"open_url","url":"https://modrinth.com/user/EclipseStudios"}},{"text":" ✦ ","color":"dark_aqua"},{"text":"[Planet Minecraft]","underlined":true,"color":"aqua","click_event":{"action":"open_url","url":"https://www.planetminecraft.com/member/elgeroingles/"}}]
 execute as @a at @s run playsound minecraft:entity.player.levelup ambient @s
+
+#author: ScrollDP
+# load.mcfunction experimental function
+execute unless data storage backpacks:state initialized run function backpacks:setup/scoreboards
