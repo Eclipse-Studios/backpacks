@@ -9,7 +9,10 @@
       "minecraft:item_name": {
         "translate": "item.backpacks.normal.4"
       },
-      "minecraft:item_model": "backpacks:backpacks/normal/4/brown"
+      "minecraft:item_model": "backpacks:backpacks/normal/4/brown",
+      "minecraft:block_entity_data": {
+        "id": "minecraft:structure_block"
+      }
     }
   }
 }

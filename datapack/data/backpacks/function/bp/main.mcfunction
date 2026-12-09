@@ -3,6 +3,10 @@
 # Get menu:
 execute as @e[tag=backpacks.backpack_menu_ready] if score @s backpacks.id = @p[advancements={backpacks:holding_bp=true}] backpacks.id run tag @s add backpacks.this_backpack_menu
 
+# If the menu was destroyed (creative players can break it by left clicking) clean up and let it be summoned again:
+execute unless entity @n[tag=backpacks.this_backpack_menu] run function backpacks:bp/control/menu_destroyed
+execute unless entity @n[tag=backpacks.this_backpack_menu] run return run advancement revoke @s only backpacks:holding_bp
+
 # Save last slot which held the backpack for prevention:
 execute if predicate backpacks:other/save_last run function backpacks:bp/control/save_last
 
